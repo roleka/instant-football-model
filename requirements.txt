@@ -1,0 +1,2 @@
+# Prediction engine and unit tests use Python standard library only.
+# Android UI dependency is declared in buildozer.spec: kivy==2.3.1

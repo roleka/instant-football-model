@@ -1,0 +1,19 @@
+{
+  "match": "AAA vs BBB",
+  "home_avg_scored_home": 1.2,
+  "away_avg_scored_away": 0.9,
+  "home_last5": ["H 2:1", "A 0:0", "H 1:2", "A 3:1", "H 1:0"],
+  "away_last5": ["A 0:1", "H 2:2", "A 1:0", "H 0:0", "A 2:1"],
+  "home_season_ppg": 1.4,
+  "away_season_ppg": 1.2,
+
+  "odds_1x2": [2.30, 3.20, 3.30],
+  "odds_ou": {"2.5": [2.70, 1.47], "3.5": [5.40, 1.16]},
+  "odds_other": {"Goal Bounds Home|0-1": 1.31, "Correct Score|1:0": 6.50, "GG/NG|No": 1.60},
+  "app_win_pct": [42, 30, 28],
+  "league_pos": [8, 14],
+  "form_pct": [60, 40],
+
+  "result": "1-0",
+  "ht_goals": 0
+}
